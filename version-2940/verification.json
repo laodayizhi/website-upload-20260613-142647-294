@@ -1,0 +1,23 @@
+{
+  "source_records": 2000,
+  "movies_generated": 2000,
+  "detail_pages": 2000,
+  "category_pages": 12,
+  "video_sources_extracted_from_uploaded_js": 20,
+  "cover_rule": "X = ((N - 1) % 150) + 1, referenced as top-level X.jpg",
+  "category_distribution": {
+    "欧美精选": 167,
+    "高清电影": 167,
+    "动作犯罪": 167,
+    "悬疑惊悚": 167,
+    "爱情剧情": 167,
+    "科幻奇幻": 167,
+    "喜剧家庭": 167,
+    "亚洲剧场": 167,
+    "动漫综艺": 166,
+    "经典怀旧": 166,
+    "年度热播": 166,
+    "文艺纪录": 166
+  },
+  "html_pages_total": 2016
+}
